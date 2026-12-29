@@ -1,0 +1,10 @@
+2026-12-29 10:46:06.169 | INVALID_MAGIC | src=127.0.0.1:62459 | len=29 | header="M991" [4D 39 39 31] | expected=M071
+2026-12-29 10:46:06.169 | INVALID_MAGIC | src=127.0.0.1:62459 | len=29 | header="M991" [4D 39 39 31] | expected=M071
+2026-12-29 10:46:06.217 | INVALID_MAGIC | src=127.0.0.1:62459 | len=29 | header="M991" [4D 39 39 31] | expected=M071
+2026-12-29 10:46:06.218 | INVALID_MAGIC | src=127.0.0.1:62459 | len=29 | header="M991" [4D 39 39 31] | expected=M071
+2026-12-29 10:46:06.271 | INVALID_MAGIC | src=127.0.0.1:62459 | len=29 | header="M991" [4D 39 39 31] | expected=M071
+2026-12-29 10:46:06.272 | INVALID_MAGIC | src=127.0.0.1:62459 | len=29 | header="M991" [4D 39 39 31] | expected=M071
+2026-12-29 10:46:06.323 | INVALID_MAGIC | src=127.0.0.1:62459 | len=29 | header="M991" [4D 39 39 31] | expected=M071
+2026-12-29 10:46:06.322 | INVALID_MAGIC | src=127.0.0.1:62459 | len=29 | header="M991" [4D 39 39 31] | expected=M071
+2026-12-29 10:46:06.375 | INVALID_MAGIC | src=127.0.0.1:62459 | len=29 | header="M991" [4D 39 39 31] | expected=M071
+2026-12-29 10:46:06.375 | INVALID_MAGIC | src=127.0.0.1:62459 | len=29 | header="M991" [4D 39 39 31] | expected=M071
