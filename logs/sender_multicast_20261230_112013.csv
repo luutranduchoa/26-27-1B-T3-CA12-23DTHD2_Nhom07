@@ -1,0 +1,2 @@
+round,mode,chunks_sent,round_duration_ms,actual_pps,nack_packets_total,nack_chunks_queued
+1,CAROUSEL,7447,3723,2000.27,0,0
