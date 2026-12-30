@@ -76,20 +76,18 @@ java -Dfile.encoding=UTF-8 -cp out vn.hutech.nhom07.bt03.MainApp
 
 ## 5. Hướng dẫn chi tiết chạy & kiểm thử trên ≥ 3 máy LAN
 
-### Bước 0: Chuẩn bị mạng & mở Tường lửa (làm trên TẤT CẢ các máy)
+### Bước 0: Chuẩn bị mạng & Tường lửa (chạy trên Terminal bình thường, KHÔNG cần Administrator)
 1. Kết nối cả 3–4 máy vào **cùng một mạng Wi-Fi Hotspot điện thoại hoặc Switch LAN**.
-2. Kiểm tra IP và tên card mạng trên từng máy (chụp ảnh `ipconfig` để dán vào Mục 1.1 của báo cáo):
+2. Mở **Terminal / CMD / PowerShell bình thường** (không cần quyền Administrator), kiểm tra IP và tên card mạng trên từng máy (chụp ảnh để dán vào Mục 1.1 của báo cáo):
    ```powershell
-   ipconfig
    hostname
+   ipconfig
    ```
-3. Mở **PowerShell bằng quyền Administrator** và chạy 3 lệnh mở cổng cho Nhóm 07:
-   ```powershell
-   netsh advfirewall firewall add rule name="BAI08-M07-UDP-MCAST" dir=in action=allow protocol=UDP localport=5070
-   netsh advfirewall firewall add rule name="BAI08-M07-UDP-NACK"  dir=in action=allow protocol=UDP localport=5071
-   netsh advfirewall firewall add rule name="BAI08-M07-TCP-BENCH" dir=in action=allow protocol=TCP localport=5071
-   ```
-4. *(Tùy chọn)* Khi Receiver đang chạy, kiểm tra máy đã gia nhập nhóm `239.255.7.1`:
+3. **Cho phép Java qua Tường lửa (không cần gõ lệnh Admin):**
+   - Bạn chỉ cần chạy luôn `run.bat` (hoặc chạy `MainApp.java` trên NetBeans).
+   - Khi cửa sổ **Windows Security Alert** tự bật lên hỏi về `Java(TM) Platform SE binary`, tích chọn cả **Private networks** và **Public networks** rồi bấm **Allow access** là xong!
+   - *(Chỉ khi máy vẫn bị chặn cổng 5070/5071 mới cần tùy chọn mở PowerShell quyền Administrator để chạy 3 lệnh `netsh advfirewall` ở Tab 4).*
+4. *(Tùy chọn – chạy được trên Terminal bình thường)* Khi Receiver đang chạy, kiểm tra máy đã gia nhập nhóm `239.255.7.1`:
    - Windows: `netsh interface ipv4 show joins`
    - Linux: `ip maddr show`
    - macOS: `netstat -g`

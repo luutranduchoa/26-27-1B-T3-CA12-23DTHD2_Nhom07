@@ -1,0 +1,4 @@
+receiver_index,target,file_size_bytes,elapsed_ms,cumulative_ms,throughput_mbps,sha256_ok
+1,192.168.1.73:5071,20971520,2100,2109,79.89,PASS
+2,192.168.1.45:5071,20971520,1883,3996,89.10,PASS
+3,192.168.0.178:5071,20971520,2018,6015,83.14,PASS

@@ -60,6 +60,17 @@ public class MainApp extends JFrame {
         add(tabs, BorderLayout.CENTER);
     }
 
+    private void stylePrimaryButton(JButton btn, Color bgColor) {
+        btn.setUI(new javax.swing.plaf.basic.BasicButtonUI());
+        btn.setBackground(bgColor);
+        btn.setForeground(Color.WHITE);
+        btn.setFont(new Font("Segoe UI", Font.BOLD, 12));
+        btn.setOpaque(true);
+        btn.setFocusPainted(false);
+        btn.setBorder(BorderFactory.createEmptyBorder(6, 14, 6, 14));
+        btn.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
+    }
+
     private void updateClock() {
         String ts = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss"));
         clockLabel.setText(NetworkUtils.getLocalHostInfo() + "  |  " + ts);
@@ -153,8 +164,7 @@ public class MainApp extends JFrame {
         statsLbl.setFont(new Font("Segoe UI", Font.BOLD, 12));
 
         JButton startBtn = new JButton("Bắt đầu phát (Start)");
-        startBtn.setBackground(new Color(28, 125, 62));
-        startBtn.setForeground(Color.WHITE);
+        stylePrimaryButton(startBtn, new Color(28, 125, 62));
         JButton stopBtn = new JButton("Dừng (Stop)");
         stopBtn.setEnabled(false);
 
@@ -329,8 +339,7 @@ public class MainApp extends JFrame {
         shaLbl.setFont(new Font("Consolas", Font.BOLD, 12));
 
         JButton startBtn = new JButton("Tham gia nhóm & Nhận tệp");
-        startBtn.setBackground(new Color(24, 92, 170));
-        startBtn.setForeground(Color.WHITE);
+        stylePrimaryButton(startBtn, new Color(24, 92, 170));
         JButton stopBtn = new JButton("Rời nhóm & Dừng");
         stopBtn.setEnabled(false);
 
